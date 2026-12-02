@@ -49,7 +49,7 @@ estudiante del tecnólogo en Análisis y Desarrollo de Software del SENA.
   <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,nodejs,python,fastapi,pytorch,js,ts,threejs,postgres,mysql,redis,supabase,docker,git,linux&perline=9" alt="Java, Spring, C#, .NET, Node.js, Python, FastAPI, PyTorch, JavaScript, TypeScript, Three.js, PostgreSQL, MySQL, Redis, Supabase, Docker, Git, Linux" />
 </p>
 
-**IA y automatización:** LangGraph, RAG, MCP, OpenRouter, Groq, n8n
+**IA y automatización:** LangGraph, RAG, MCP, OpenRouter, Groq, n8n<br />
 **Arquitectura:** hexagonal, DDD, CQRS, REST, JWT, bases de datos hasta 4NF
 
 ---
