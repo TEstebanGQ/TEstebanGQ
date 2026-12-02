@@ -27,13 +27,13 @@
     </g><g class="fade" style="animation-delay:0.08s">
       <rect x="328" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
       <text x="350" y="144" font-size="15" font-weight="600" fill="#4b7a74">Commits (año)</text>
-      <text x="350" y="186" font-size="36" font-weight="800" fill="#08262a">857</text>
+      <text x="350" y="186" font-size="36" font-weight="800" fill="#08262a">526</text>
       <rect x="350" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
       <rect class="grow" x="350" y="200" width="216.0" height="6" rx="3" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.16s">
       <rect x="612" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
       <text x="634" y="144" font-size="15" font-weight="600" fill="#4b7a74">Pull requests</text>
-      <text x="634" y="186" font-size="36" font-weight="800" fill="#08262a">19</text>
+      <text x="634" y="186" font-size="36" font-weight="800" fill="#08262a">12</text>
       <rect x="634" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
       <rect class="grow" x="634" y="200" width="6.0" height="6" rx="3" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.24s">

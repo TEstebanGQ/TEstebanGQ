@@ -27,9 +27,9 @@
     </g><g class="fade" style="animation-delay:0.08s">
       <circle cx="54" cy="174" r="7" fill="#f1e05a"/>
       <text x="74" y="180" font-size="18" font-weight="600" fill="#08262a">JavaScript</text>
-      <text x="330" y="180" font-size="17" text-anchor="end" fill="#4b7a74">26.0%</text>
+      <text x="330" y="180" font-size="17" text-anchor="end" fill="#4b7a74">26.2%</text>
       <rect x="360" y="165" width="760" height="14" rx="7" fill="#c4ebe4" fill-opacity=".6"/>
-      <rect class="grow" style="animation-delay:0.28s" x="360" y="165" width="537.7" height="14" rx="7" fill="url(#bar)"/>
+      <rect class="grow" style="animation-delay:0.28s" x="360" y="165" width="543.0" height="14" rx="7" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.16s">
       <circle cx="54" cy="218" r="7" fill="#b07219"/>
       <text x="74" y="224" font-size="18" font-weight="600" fill="#08262a">Java</text>
@@ -39,7 +39,7 @@
     </g><g class="fade" style="animation-delay:0.24s">
       <circle cx="54" cy="262" r="7" fill="#3572A5"/>
       <text x="74" y="268" font-size="18" font-weight="600" fill="#08262a">Python</text>
-      <text x="330" y="268" font-size="17" text-anchor="end" fill="#4b7a74">13.5%</text>
+      <text x="330" y="268" font-size="17" text-anchor="end" fill="#4b7a74">13.4%</text>
       <rect x="360" y="253" width="760" height="14" rx="7" fill="#c4ebe4" fill-opacity=".6"/>
       <rect class="grow" style="animation-delay:0.44s" x="360" y="253" width="279.2" height="14" rx="7" fill="url(#bar)"/>
     </g><g class="fade" style="animation-delay:0.32s">
