@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Profile Signal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#effbf8"/><stop offset="1" stop-color="#e0f5f1"/></linearGradient>
+    <radialGradient id="glow" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#0d9488" stop-opacity=".18"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .fade, .grow { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect width="1200" height="250" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="250" rx="22" fill="url(#glow)"/>
+  <rect x="14" y="14" width="1172" height="222" rx="16" fill="#ffffff" fill-opacity=".55" stroke="#c4ebe4"/>
+  <text x="44" y="66" font-size="30" font-weight="700" fill="#08262a">Profile Signal</text>
+  <text x="44" y="94" font-size="16" font-weight="600" fill="#0d9488">Estadísticas de GitHub en vivo</text>
+  
+  <g class="fade" style="animation-delay:0s">
+      <rect x="44" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
+      <text x="66" y="144" font-size="15" font-weight="600" fill="#4b7a74">Estrellas</text>
+      <text x="66" y="186" font-size="36" font-weight="800" fill="#08262a">2</text>
+      <rect x="66" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
+      <rect class="grow" x="66" y="200" width="6.0" height="6" rx="3" fill="url(#bar)"/>
+    </g><g class="fade" style="animation-delay:0.08s">
+      <rect x="328" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
+      <text x="350" y="144" font-size="15" font-weight="600" fill="#4b7a74">Commits (año)</text>
+      <text x="350" y="186" font-size="36" font-weight="800" fill="#08262a">857</text>
+      <rect x="350" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
+      <rect class="grow" x="350" y="200" width="216.0" height="6" rx="3" fill="url(#bar)"/>
+    </g><g class="fade" style="animation-delay:0.16s">
+      <rect x="612" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
+      <text x="634" y="144" font-size="15" font-weight="600" fill="#4b7a74">Pull requests</text>
+      <text x="634" y="186" font-size="36" font-weight="800" fill="#08262a">19</text>
+      <rect x="634" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
+      <rect class="grow" x="634" y="200" width="6.0" height="6" rx="3" fill="url(#bar)"/>
+    </g><g class="fade" style="animation-delay:0.24s">
+      <rect x="896" y="114" width="260" height="104" rx="14" fill="#ffffff" stroke="#c4ebe4"/>
+      <text x="918" y="144" font-size="15" font-weight="600" fill="#4b7a74">Seguidores</text>
+      <text x="918" y="186" font-size="36" font-weight="800" fill="#08262a">12</text>
+      <rect x="918" y="200" width="216" height="6" rx="3" fill="#c4ebe4"/>
+      <rect class="grow" x="918" y="200" width="6.0" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+  <text x="1160" y="224" font-size="12" text-anchor="end" fill="#9cc9c2">actualizado 2 de dic de 2026</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061719"/><stop offset="1" stop-color="#0a2a2d"/></linearGradient>
+    <radialGradient id="glow" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".18"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade .7s ease forwards; }
+    .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .fade, .grow { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect width="1200" height="230" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="230" rx="22" fill="url(#glow)"/>
+  <rect x="14" y="14" width="1172" height="202" rx="16" fill="#0c2226" fill-opacity=".55" stroke="#15434a"/>
+  
+  
+  
+  <g class="fade">
+    
+    <text x="230" y="132" font-size="52" font-weight="800" text-anchor="middle" fill="#2dd4bf">968</text>
+    <text x="230" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#e6fffb">Contribuciones</text>
+    <text x="230" y="190" font-size="14" text-anchor="middle" fill="#7fb3ad">último año</text>
+    <line x1="420" y1="70" x2="420" y2="190" stroke="#15434a"/>
+    <circle cx="600" cy="112" r="58" fill="none" stroke="url(#bar)" stroke-width="5"/>
+    
+    <text x="600" y="130" font-size="52" font-weight="800" text-anchor="middle" fill="#e6fffb">3</text>
+    <text x="600" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#e6fffb"></text>
+    <text x="600" y="190" font-size="14" text-anchor="middle" fill="#7fb3ad"></text>
+    <text x="600" y="198" font-size="17" font-weight="600" text-anchor="middle" fill="#22d3ee">Racha actual</text>
+    <line x1="780" y1="70" x2="780" y2="190" stroke="#15434a"/>
+    
+    <text x="970" y="132" font-size="52" font-weight="800" text-anchor="middle" fill="#2dd4bf">7</text>
+    <text x="970" y="166" font-size="17" font-weight="600" text-anchor="middle" fill="#e6fffb">Racha más larga</text>
+    <text x="970" y="190" font-size="14" text-anchor="middle" fill="#7fb3ad">días seguidos</text>
+  </g>
+  <text x="1160" y="204" font-size="12" text-anchor="end" fill="#3f6f6a">actualizado 2 de dic de 2026</text>
+</svg>
