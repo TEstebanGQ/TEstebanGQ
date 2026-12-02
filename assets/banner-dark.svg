@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Tomás Esteban González Quintero, desarrollador full stack">
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .ln { fill: none; stroke: #cba557; stroke-width: 1.2; stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw 2.4s cubic-bezier(.6,.05,.2,1) forwards; }
+    .l2 { animation-delay: .25s; opacity: .7; } .l3 { animation-delay: .5s; } .l4 { animation-delay: .8s; opacity: .55; } .l5 { animation-delay: 1s; opacity: .55; }
+    .runes { opacity: 0; animation: fade 1.2s ease 1.6s forwards; }
+    .spin { transform-origin: 1000px 180px; animation: turn 120s linear infinite; }
+    .rise { opacity: 0; animation: rise 1s ease forwards; }
+    .d1 { animation-delay: .3s; } .d2 { animation-delay: .6s; } .d3 { animation-delay: 1s; }
+    .type { clip-path: inset(0 100% 0 0); animation: type 1.6s steps(24) 1.6s forwards; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes fade { to { opacity: .75; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; clip-path: none !important; } }
+  </style>
+  <rect width="1200" height="360" rx="18" fill="#171329"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#2a2347"/>
+  <defs><path id="ring" d="M1000,180 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/></defs>
+  <g class="spin">
+    <circle class="ln" cx="1000" cy="180" r="172"/>
+    <circle class="ln l2" cx="1000" cy="180" r="128"/>
+    <circle class="ln l3" cx="1000" cy="180" r="74"/>
+    <polygon class="ln l4" points="1000,8 1149,266 851,266"/>
+    <polygon class="ln l5" points="1000,352 851,94 1149,94"/>
+    <text class="mono runes" font-size="13" letter-spacing="5" fill="#cba557"><textPath href="#ring">{ } &lt;/&gt; =&gt; λ ∴ ⟨ ⟩ :: ∀ &amp;&amp; ⊢ { } &lt;= ⇒ ∅ ¬ ∃ ≡ |&gt; ⟨ ⟩ ∴ λ =&gt; { } ⊢ ∀ :: ≡ ∃ |&gt; ⇒ ∅</textPath></text>
+  </g>
+  <text class="serif rise" x="64" y="92" font-size="20" font-style="italic" fill="#cba557">Bucaramanga, Colombia</text>
+  <text class="serif rise d1" x="60" y="168" font-size="64" fill="#e8e3f4" letter-spacing="-1">Tomás Esteban</text>
+  <text class="serif rise d1" x="60" y="234" font-size="64" fill="#e8e3f4" letter-spacing="-1">González Quintero</text>
+  <text class="serif rise d2" x="64" y="276" font-size="21" fill="#aaa2c4">Desarrollador full stack: sistemas en producción, agentes de IA y automatización</text>
+  <g class="rise d3">
+    <text class="mono" x="64" y="320" font-size="17" fill="#cba557">~$</text>
+    <text class="mono type" x="96" y="320" font-size="17" fill="#86e5d7">abrir portafolio --magia</text>
+    <rect class="caret" x="328" y="306" width="9" height="18" fill="#cba557"/>
+  </g>
+</svg>
